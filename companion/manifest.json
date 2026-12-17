@@ -1,0 +1,27 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "chyron-newsticker",
+	"name": "Chyron NewsTicker",
+	"shortname": "newsticker",
+	"description": "Play, pause, resume and stop runlevels on a Chyron NewsTicker",
+	"version": "0.1.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-chyron-newsticker.git",
+	"bugs": "https://github.com/bitfocus/companion-module-chyron-newsticker/issues",
+	"maintainers": [
+		{
+			"name": "yodersm"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Chyron",
+	"products": ["NewsTicker"],
+	"keywords": ["ticker", "crawl", "graphics", "cg"]
+}
